@@ -15,16 +15,24 @@ body {
   height: 50%;
   display: flex;
   gap: 30px;
+  background-color: #fff;
 }
 
 .mundial h1 {
   font-size: 70px;
   text-align: center;
   color: #135801;
+  
 }
 
 .mundial img {
   height: 250px;
+}
+
+.video {
+  width: 10px;
+  position: absolute;
+  z-index: -22;
 }
 
 /* CONTAINER REBAIXADO */
@@ -32,6 +40,7 @@ body {
   height: 50%;
   display: flex;
   gap: 50px;
+  background-color: #fff;
 }
 
 .rebaixado h2 {
@@ -47,6 +56,7 @@ body {
 /* RESPONSIVO */
 @media (max-width: 800px) {
   body {
+    background-color: #fff;
     height: 100vh;
     display: flex;
     flex-direction: column;
@@ -73,6 +83,9 @@ body {
   .mundial img,
   .rebaixado img {
     height: 160px;
+  }
+  .video {
+    width: 10px;
   }
 }
 
